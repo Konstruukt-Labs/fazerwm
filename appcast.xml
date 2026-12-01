@@ -3,6 +3,28 @@
     <channel>
         <title>FazerWM</title>
         <item>
+            <title>2026.12.01-beta.2</title>
+            <pubDate>Tue, 01 Dec 2026 10:06:01 +0000</pubDate>
+            <link>https://fazerwm.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2026.12.01.43</sparkle:version>
+            <sparkle:shortVersionString>2026.12.01-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What's new
+
+- If your config still uses the old keybind layout, your binds are reset to the new defaults at launch. The old config is saved as `config.yaml.bak-<date>` first, and a notice explains the reset. Vi or emacs direction keys are kept, the built-in Hyper key and the hold-Hyper hint are switched on, and a named workspace focused with Hyper plus a key becomes a single key.
+- Gesture bindings are reset along with the keybinds, so gestures follow the same modifier grammar. Finger counts and overlay swipe settings are kept, and the notice explains how to restore a custom gesture from the backup.
+- The undocumented tearOffDrop setting is removed; a leftover line in your config is ignored.
+
+## Fixes
+
+- The hint sheet shown while holding Hyper now keeps every binding that uses the modifiers you're holding, instead of picking a single section. Holding Hyper with Shift now lists the column moves, workspace carries and display sends that use Shift, where it previously showed only the Windows section. A combination nothing is bound to shows the full sheet.
+
+]]></description>
+            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.01-beta.2/FazerWM-2026.12.01-beta.2.dmg" length="6633107" type="application/octet-stream" sparkle:edSignature="o1l5mJf/uwUTDzgMeT0vz6o17ooaSbXN5TsKmOZLGDCbwzcW7w3rsa6C0cLJglYhmalZzeiaf9ppXWNtNonPAg=="/>
+        </item>
+        <item>
             <title>2026.12.01-beta</title>
             <pubDate>Tue, 01 Dec 2026 02:57:00 +0000</pubDate>
             <link>https://fazerwm.app</link>
