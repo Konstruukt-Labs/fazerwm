@@ -1,3 +1,17 @@
+## FazerWM 2026.12.01-beta.2 — 2026-12-01
+
+## What's new
+
+- If your config still uses the old keybind layout, your binds are reset to the new defaults at launch. The old config is saved as `config.yaml.bak-<date>` first, and a notice explains the reset. Vi or emacs direction keys are kept, the built-in Hyper key and the hold-Hyper hint are switched on, and a named workspace focused with Hyper plus a key becomes a single key.
+- Gesture bindings are reset along with the keybinds, so gestures follow the same modifier grammar. Finger counts and overlay swipe settings are kept, and the notice explains how to restore a custom gesture from the backup.
+- The undocumented tearOffDrop setting is removed; a leftover line in your config is ignored.
+
+## Fixes
+
+- The hint sheet shown while holding Hyper now keeps every binding that uses the modifiers you're holding, instead of picking a single section. Holding Hyper with Shift now lists the column moves, workspace carries and display sends that use Shift, where it previously showed only the Windows section. A combination nothing is bound to shows the full sheet.
+
+---
+
 ## FazerWM 2026.12.01-beta — 2026-12-01
 
 ## What's new
