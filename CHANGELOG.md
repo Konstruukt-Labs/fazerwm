@@ -1,3 +1,19 @@
+## FazerWM 2026.12.02-beta — 2026-12-02
+
+## What's new
+
+- Hyper+S opens a sizing dialog for the focused window (Pro). Set the width and height directly, or press the down arrow for a grid of size presets. Presets come from a `sizePresets` list in config.yaml, with built-in screen, video, web, device and foldable defaults, and a preset can size the browser's page area instead of the whole window. The new Window Sizes tab in settings holds the keybind and a preset editor.
+- Sessions now restore monocle mode along with each window's monocle size. Monocle comes back on only after your saved windows have matched, so a different set of windows never starts in monocle.
+- Caps Lock now always maps to F18 and serves as the Hyper key. The hyperTrigger setting is gone, and a leftover line in config.yaml is ignored, so the right Ctrl, Option and Shift triggers no longer work.
+- The first-launch wizard's buttons now share consistent widths, and status rows with an action are clickable, doing the same as their button.
+
+## Fixes
+
+- A tiled column with an explicitly set width now widens to accept a window whose minimum width is larger, instead of repeatedly forcing the window back down to the narrower width.
+- The Hyper chord setting is shown whether or not Caps Lock is the Hyper key, and the field behaves like the other keybind rows: the default displays as placeholder text and the clear button appears only for a custom chord.
+
+---
+
 ## FazerWM 2026.12.01-beta.2 — 2026-12-01
 
 ## What's new
