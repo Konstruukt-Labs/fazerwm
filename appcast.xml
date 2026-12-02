@@ -3,6 +3,30 @@
     <channel>
         <title>FazerWM</title>
         <item>
+            <title>2026.12.02-beta</title>
+            <pubDate>Wed, 02 Dec 2026 00:29:19 +0000</pubDate>
+            <link>https://fazerwm.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2026.12.02.44</sparkle:version>
+            <sparkle:shortVersionString>2026.12.02-beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What's new
+
+- Hyper+S opens a sizing dialog for the focused window (Pro). Set the width and height directly, or press the down arrow for a grid of size presets. Presets come from a `sizePresets` list in config.yaml, with built-in screen, video, web, device and foldable defaults, and a preset can size the browser's page area instead of the whole window. The new Window Sizes tab in settings holds the keybind and a preset editor.
+- Sessions now restore monocle mode along with each window's monocle size. Monocle comes back on only after your saved windows have matched, so a different set of windows never starts in monocle.
+- Caps Lock now always maps to F18 and serves as the Hyper key. The hyperTrigger setting is gone, and a leftover line in config.yaml is ignored, so the right Ctrl, Option and Shift triggers no longer work.
+- The first-launch wizard's buttons now share consistent widths, and status rows with an action are clickable, doing the same as their button.
+
+## Fixes
+
+- A tiled column with an explicitly set width now widens to accept a window whose minimum width is larger, instead of repeatedly forcing the window back down to the narrower width.
+- The Hyper chord setting is shown whether or not Caps Lock is the Hyper key, and the field behaves like the other keybind rows: the default displays as placeholder text and the clear button appears only for a custom chord.
+
+]]></description>
+            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.02-beta/FazerWM-2026.12.02-beta.dmg" length="6731234" type="application/octet-stream" sparkle:edSignature="/8xXmrTjYIoCeO0uaVPYOZEKE8nyCbRtkgvpDjKlXl0+oVGiqwUYoU5UulOZiqUtmfC+fQuKU5YwU+iLn6pRAQ=="/>
+        </item>
+        <item>
             <title>2026.12.01-beta.2</title>
             <pubDate>Tue, 01 Dec 2026 10:06:01 +0000</pubDate>
             <link>https://fazerwm.app</link>
@@ -98,24 +122,6 @@
 
 ]]></description>
             <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.11.26/FazerWM-2026.11.26.dmg" length="6521568" type="application/octet-stream" sparkle:edSignature="Q+4afuDpN4w1P9tWrZmXHvw2jFRotzOGo5Vp4/SRhHmCOjqSbikMefE4vXSePCZdd8tTLYuOtOmJ4Aj/ZlyfDA=="/>
-        </item>
-        <item>
-            <title>2026.11.26-beta</title>
-            <pubDate>Thu, 26 Nov 2026 00:10:57 +0000</pubDate>
-            <link>https://fazerwm.app</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>2026.11.26.39</sparkle:version>
-            <sparkle:shortVersionString>2026.11.26-beta</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new
-
-- FazerWM now has a built-in Hyper key: hold Caps Lock to use it as Hyper, tap it to toggle Caps Lock. Karabiner-Elements is no longer needed for this.
-- A new Settings toggle controls the Caps Lock Hyper mapping and is on by default.
-- First-run setup no longer asks you to configure Karabiner, and if FazerWM's old rule is still in karabiner.json, you're offered a one-time option to disable or remove it.
-
-]]></description>
-            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.11.26-beta/FazerWM-2026.11.26-beta.dmg" length="6521510" type="application/octet-stream" sparkle:edSignature="58keIO+jXhcIwuSltHLlNynsFE9UraGzey2ch6SEqxzDZCevQotT2oPuxtwdoqeQIKxalRNsv5oBBwBAeK+DDw=="/>
         </item>
         <item>
             <title>2026.11.24</title>
