@@ -1,3 +1,34 @@
+## FazerWM 2026.12.02 — 2026-12-02
+
+## What's new
+
+- First-run setup is now a Setup Assistant: it opens with a welcome step, then walks through the Hyper key, how workspaces and columns fit together, drag and drop, and gestures before the macOS settings changes and permissions. It points to Discord, the docs and Settings › Support for help, and quitting early no longer leaves it stranded.
+- Keybinds now derive from a modifier grammar instead of a long list of individual binds. The new default layout: Hyper focuses windows, Hyper+Cmd acts on columns, Hyper+Option on workspaces, Hyper+Ctrl on displays, and holding Shift (the carry modifier) moves the focused item instead of moving focus. Arrow, vi and emacs direction presets are available, per-bind overrides still work, and the Keybinds tab shows the grammar plus anything outside it.
+- If your config still uses the old keybind layout, your binds are reset to the new defaults at launch. The old config is saved as `config.yaml.bak-<date>` first, and a notice explains the reset. Vi or emacs direction keys are kept, the built-in Hyper key and the hold-Hyper hint are switched on, and a named workspace focused with Hyper plus a key becomes a single key.
+- Swipe gestures follow the keybind layout: a bare swipe focuses windows, and the carry, column, workspace and display modifiers choose what a swipe acts on. Settings gives each gesture an editable row for its swipe, finger count and modifiers, where a modifier can be a fixed key or a role that tracks the keybind layout.
+- Gesture bindings are reset along with the keybinds, so gestures follow the same modifier grammar. Finger counts and overlay swipe settings are kept, and the notice explains how to restore a custom gesture from the backup.
+- Holding Hyper for about half a second shows the sheet narrowed to the modifiers held (on by default); any key or mouse press, the overview or the switcher closes it, and a combination nothing is bound to shows the full sheet.
+- A shortcut cheat sheet opens on Hyper+F1 and from the menu bar, built from your resolved binds and grouped into Windows, Columns, Workspaces and General. 
+- Hyper+S opens a sizing dialog for the focused window (Pro). Set the width and height directly, or press the down arrow for a grid of size presets. Presets come from a `sizePresets` list in config.yaml, with built-in screen, video, web, device and foldable defaults, and a preset can size the browser's page area instead of the whole window, including in Firefox. The new Window Sizes tab in settings holds the keybind and a preset editor.
+- Named workspaces can take a key like numbered ones, with their focus, move-window and move-column chords derived from the grammar and the old per-workspace fields as overrides.
+- Consume and expel replace merge and extract for moving a window across columns; binds and gestures written for the old actions keep working.
+- You can step through workspaces on the direction keys, focus the adjacent display's current workspace, and carry the focused window through the current display's workspaces, named ones included.
+- In a column with stacked windows, Hyper plus the column modifier with up and down grows or shrinks the focused window, and the split holds in the layout, the overview and the drop zones.
+- Sessions now restore monocle mode along with each window's monocle size. Monocle comes back on only after your saved windows have matched, so a different set of windows never starts in monocle.
+- The menu bar gains a Support item that opens Settings on the Support section, and the menu is sorted alphabetically.
+
+## Fixes
+
+- A tiled column with an explicitly set width now widens to accept a window whose minimum width is larger, instead of repeatedly forcing the window back down to the narrower width.
+- A column inserted at the end of a workspace now scrolls into view and stays there, instead of the view snapping back to the previous column.
+- Hide tiled windows, fullscreen, minimize and monocle fall back to their default binds when missing from config, instead of resolving to unbound.
+- The bind recorder recognizes the configured Hyper chord, recording it as Hyper rather than raw modifiers like right Option.
+- Tab tooltips wrap long titles at word boundaries instead of running off one line.
+- The overview's label font size fallback now matches the default config, so a config without the key renders the same as a fresh one.
+- Also includes internal improvements.
+
+---
+
 ## FazerWM 2026.12.02-beta — 2026-12-02
 
 ## What's new
