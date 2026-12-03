@@ -1,3 +1,23 @@
+## FazerWM 2026.12.03-beta — 2026-12-03
+
+## What's new
+
+- Tabbed columns can now label each tab with the app name or window title, chosen in Settings. The text colour is picked for contrast against the tab colour, one size setting covers every tab, and labels hide on strips too narrow to fit them. The active tab carries no label by default because its window's title is already visible; "Display label on active tab" brings it back. The default strip width is now 16 px, suggest you update to that size.
+- Drag a tab to reorder a tabbed column. The target tab highlights while you drag, the window lands at that spot and takes focus on release, and a press without movement still focuses the tab.
+- The tab strip can now run along the top of a column, alongside the existing left and right positions. A top strip uses horizontal labels, takes its room from the column's height rather than its width, and Settings gains a Top option.
+- The browser page-size preset option is now called a viewport, the term web developers use, in the Window Sizes toggle and the Hyper+S dialog.
+- The Columns settings are regrouped by what they control: strip placement, width and labels sit together, then tab size and shape, then colours.
+
+## Fixes
+
+- The green button now fullscreens the active tab in a tabbed column instead of whichever tab came first in list order.
+- A monocle window no longer ends up pinned at a clamped width or height after a display reconnects, a state that previously lasted until restart.
+- Dragging a window across displays no longer breaks off when the window reports a size change mid-drag.
+- A focused neighbouring window's shadow no longer falls across a column's tab strip.
+- Tabs with fixed or proportional sizes now shrink to fit the column when they would otherwise overflow it.
+
+---
+
 ## FazerWM 2026.12.02 — 2026-12-02
 
 ## What's new
