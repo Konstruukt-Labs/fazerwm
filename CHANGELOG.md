@@ -1,3 +1,17 @@
+## FazerWM 2026.12.10-beta — 2026-12-10
+
+## What's new
+
+- The focus ring now appears on windows FazerWM doesn't manage while they hold focus, instead of staying on the previously focused tiled window. When the ringed window leaves the screen, focus returns to the most recent window.
+- Single-window columns in monocle now park at their monocle size, and the overview draws them centred at that size rather than stretched across the tile, so parked previews match what the overview shows.
+
+## Fixes
+
+- Pressing an unmanaged window that sits over a tile no longer grabs the tile underneath, which used to show drop zones for a window that never moved when the pointer crossed to another display.
+- Dropping a window onto an existing stack keeps the stack's width; it previously expanded to fill the display.
+
+---
+
 ## FazerWM 2026.12.03-beta — 2026-12-03
 
 ## What's new
