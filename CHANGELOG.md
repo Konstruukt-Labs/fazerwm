@@ -1,3 +1,28 @@
+## FazerWM 2026.12.11 — 2026-12-11
+
+## What's new
+
+- Tabbed columns can now label each tab with the app name or window title, chosen in Settings. The text colour is picked for contrast against the tab colour, one size setting covers every tab, and labels hide on strips too narrow to fit them. The active tab carries no label by default because its window's title is already visible; "Display label on active tab" brings it back. The default strip width is now 16 px, and you may want to update yours to match.
+- Drag a tab to reorder a tabbed column. The target tab highlights while you drag, the window lands at that spot and takes focus on release, and a press without movement still focuses the tab.
+- The tab strip can now run along the top of a column, alongside the existing left and right positions. A top strip uses horizontal labels, takes its room from the column's height rather than its width, and Settings gains a Top option.
+- The focus ring now appears on windows FazerWM doesn't manage while they hold focus, instead of staying on the previously focused tiled window. When the ringed window leaves the screen, focus returns to the most recent window.
+- Single-window columns in monocle now park at their monocle size, and the overview draws them centred at that size rather than stretched across the tile, so parked previews match what the overview shows.
+- The browser page-size preset option is now called a viewport, the term web developers use, in the Window Sizes toggle and the Hyper+S dialog.
+- The Columns settings are regrouped by what they control: strip placement, width and labels sit together, then tab size and shape, then colours.
+
+## Fixes
+
+- The green button now fullscreens the active tab in a tabbed column instead of whichever tab came first in list order.
+- A monocle window no longer ends up pinned at a clamped width or height after a display reconnects, a state that previously lasted until restart.
+- Dragging a window across displays no longer breaks off when the window reports a size change mid-drag.
+- Pressing an unmanaged window that sits over a tile no longer grabs the tile underneath, which used to show drop zones for a window that never moved when the pointer crossed to another display.
+- Dropping a window onto an existing stack keeps the stack's width; it previously expanded to fill the display.
+- A focused neighbouring window's shadow no longer falls across a column's tab strip.
+- Tabs with fixed or proportional sizes now shrink to fit the column when they would otherwise overflow it.
+- Also includes internal improvements.
+
+---
+
 ## FazerWM 2026.12.10-beta — 2026-12-10
 
 ## What's new
