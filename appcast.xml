@@ -3,6 +3,30 @@
     <channel>
         <title>FazerWM</title>
         <item>
+            <title>2026.12.12-beta.4</title>
+            <pubDate>Sat, 12 Dec 2026 07:24:14 +0000</pubDate>
+            <link>https://fazerwm.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2026.12.12.52</sparkle:version>
+            <sparkle:shortVersionString>2026.12.12-beta.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What's new
+
+- Floating window rules can now take their position from a real window: the Window position section lists the floating windows a rule matches, and selecting one fills in X and Y from its current position, as percentages of the display.
+- The X and Y position fields are now directly editable, with a Custom preset. Valid values apply as you type, invalid input gets a red outline while the last valid value stays in place, and fractional percentages like 12.5% are preserved exactly.
+
+## Fixes
+
+- Command-Tab, Command-` and Dock clicks now focus an app whose current window is ignored for focus, falling back to its most recent window that isn't.
+- Clicking a window, or choosing one in Recent Windows or the overview, now focuses the window you picked even when its app reports an ignored window as the focused one.
+- Closing a window that is ignored for focus no longer restores focus to the previous window, unless you had focused that window yourself.
+- Update checks now read the live feed instead of a cached copy, so a just-released version shows up right away rather than up to five minutes late.
+
+]]></description>
+            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.12-beta.4/FazerWM-2026.12.12-beta.4.dmg" length="6831153" type="application/octet-stream" sparkle:edSignature="0vquAALy3xLNlSDvC3gB9DCVTHF6Us11ise50vpzx3UjecQlkMhlQJlxwFoPfE98SveOIgBRG7D8oUY3YIOzBw=="/>
+        </item>
+        <item>
             <title>2026.12.12-beta.3</title>
             <pubDate>Sat, 12 Dec 2026 05:12:04 +0000</pubDate>
             <link>https://fazerwm.app</link>
@@ -39,22 +63,6 @@
 
 ]]></description>
             <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.12-beta.2/FazerWM-2026.12.12-beta.2.dmg" length="6803322" type="application/octet-stream" sparkle:edSignature="/F++NiGORMoleh9BcVFzhc3KOP4Cn6NV7GCTBzeDyB9MAhGEpGlz/fF9ZzRCwdFBEkkro57vQ5Sod0Z6CrBsDw=="/>
-        </item>
-        <item>
-            <title>2026.12.12-beta</title>
-            <pubDate>Sat, 12 Dec 2026 01:48:26 +0000</pubDate>
-            <link>https://fazerwm.app</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>2026.12.12.49</sparkle:version>
-            <sparkle:shortVersionString>2026.12.12-beta</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Fixes
-
-- Fixed a bug where a window could get stuck at full height and never shrink again after a display change. Minimum window sizes are now learned more carefully and reset whenever your display setup changes.
-
-]]></description>
-            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.12-beta/FazerWM-2026.12.12-beta.dmg" length="6778140" type="application/octet-stream" sparkle:edSignature="wdLUc0siU98NEhPMxW7+sAnvm3MeIgpuC46g2M7CtKOAwJk4pyG6BJmJWu/3GeS6NyUnYKBqsQFCCFiUbC8YDg=="/>
         </item>
         <item>
             <title>2026.12.11</title>
