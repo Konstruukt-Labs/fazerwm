@@ -1,3 +1,12 @@
+## FazerWM 2026.12.12-beta.3 — 2026-12-12
+
+## What's new
+
+- A window ignored for focus now takes focus when you click it or ask FazerWM to focus it, including through Recent Windows, the overview, keyboard shortcuts, and gestures. It still won't take focus on its own.
+- The ignore options in the window rule editor now use plain-language wording.
+
+---
+
 ## FazerWM 2026.12.12-beta.2 — 2026-12-12
 
 ## What's new
