@@ -1,3 +1,11 @@
+## FazerWM 2026.12.12-beta — 2026-12-12
+
+## Fixes
+
+- Fixed a bug where a window could get stuck at full height and never shrink again after a display change. Minimum window sizes are now learned more carefully and reset whenever your display setup changes.
+
+---
+
 ## FazerWM 2026.12.11 — 2026-12-11
 
 ## What's new
