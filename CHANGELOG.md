@@ -1,3 +1,16 @@
+## FazerWM 2026.12.12-beta.2 — 2026-12-12
+
+## What's new
+
+- Window rules can now ignore windows: either stop FazerWM from managing them entirely, or just keep them out of tiling, focus, and the recent windows switcher.
+- The rule editor also gained a subrole match, so a rule can target windows by their accessibility subrole.
+
+## Fixes
+
+- Changes to a named workspace's presence or label in Settings now take effect immediately instead of only after a relaunch.
+
+---
+
 ## FazerWM 2026.12.12-beta — 2026-12-12
 
 ## Fixes
