@@ -3,6 +3,22 @@
     <channel>
         <title>FazerWM</title>
         <item>
+            <title>2026.12.12-beta</title>
+            <pubDate>Sat, 12 Dec 2026 01:48:26 +0000</pubDate>
+            <link>https://fazerwm.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2026.12.12.49</sparkle:version>
+            <sparkle:shortVersionString>2026.12.12-beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Fixes
+
+- Fixed a bug where a window could get stuck at full height and never shrink again after a display change. Minimum window sizes are now learned more carefully and reset whenever your display setup changes.
+
+]]></description>
+            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.12-beta/FazerWM-2026.12.12-beta.dmg" length="6778140" type="application/octet-stream" sparkle:edSignature="wdLUc0siU98NEhPMxW7+sAnvm3MeIgpuC46g2M7CtKOAwJk4pyG6BJmJWu/3GeS6NyUnYKBqsQFCCFiUbC8YDg=="/>
+        </item>
+        <item>
             <title>2026.12.11</title>
             <pubDate>Fri, 11 Dec 2026 00:17:57 +0000</pubDate>
             <link>https://fazerwm.app</link>
