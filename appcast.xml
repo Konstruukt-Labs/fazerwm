@@ -3,6 +3,23 @@
     <channel>
         <title>FazerWM</title>
         <item>
+            <title>2026.12.12-beta.3</title>
+            <pubDate>Sat, 12 Dec 2026 05:12:04 +0000</pubDate>
+            <link>https://fazerwm.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2026.12.12.51</sparkle:version>
+            <sparkle:shortVersionString>2026.12.12-beta.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What's new
+
+- A window ignored for focus now takes focus when you click it or ask FazerWM to focus it, including through Recent Windows, the overview, keyboard shortcuts, and gestures. It still won't take focus on its own.
+- The ignore options in the window rule editor now use plain-language wording.
+
+]]></description>
+            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.12-beta.3/FazerWM-2026.12.12-beta.3.dmg" length="6806443" type="application/octet-stream" sparkle:edSignature="700phy0IN5+rYdwNZ/ZpVKAioTtvSLUII49PxGi7MAIdhSvFt2msB4hJb6d9aVajcNK5TVbnVFtpTJbs0llrAA=="/>
+        </item>
+        <item>
             <title>2026.12.12-beta.2</title>
             <pubDate>Sat, 12 Dec 2026 04:30:29 +0000</pubDate>
             <link>https://fazerwm.app</link>
@@ -70,28 +87,6 @@
 
 ]]></description>
             <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.11/FazerWM-2026.12.11.dmg" length="6778514" type="application/octet-stream" sparkle:edSignature="1Ml82RgMejNhCs5SI4Tf4JDzY+7qAkgxA5IPaKZqII07XhT7FDrz8H3JwZll7MYZqK2+mgln6GptiwLPgbEqDw=="/>
-        </item>
-        <item>
-            <title>2026.12.10-beta</title>
-            <pubDate>Thu, 10 Dec 2026 05:16:15 +0000</pubDate>
-            <link>https://fazerwm.app</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>2026.12.10.47</sparkle:version>
-            <sparkle:shortVersionString>2026.12.10-beta</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new
-
-- The focus ring now appears on windows FazerWM doesn't manage while they hold focus, instead of staying on the previously focused tiled window. When the ringed window leaves the screen, focus returns to the most recent window.
-- Single-window columns in monocle now park at their monocle size, and the overview draws them centred at that size rather than stretched across the tile, so parked previews match what the overview shows.
-
-## Fixes
-
-- Pressing an unmanaged window that sits over a tile no longer grabs the tile underneath, which used to show drop zones for a window that never moved when the pointer crossed to another display.
-- Dropping a window onto an existing stack keeps the stack's width; it previously expanded to fill the display.
-
-]]></description>
-            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.10-beta/FazerWM-2026.12.10-beta.dmg" length="6778624" type="application/octet-stream" sparkle:edSignature="ee61HWUSyByqz0AcQ6ovQCCXqRHM48/vEPv/MmLWc0RbQzaOSiPMVbNXd16KLfBHbHz4HoHMIHicG/ThcBeuCg=="/>
         </item>
         <item>
             <title>2026.12.02</title>
