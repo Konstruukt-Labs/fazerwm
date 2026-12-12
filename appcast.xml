@@ -3,6 +3,27 @@
     <channel>
         <title>FazerWM</title>
         <item>
+            <title>2026.12.12-beta.2</title>
+            <pubDate>Sat, 12 Dec 2026 04:30:29 +0000</pubDate>
+            <link>https://fazerwm.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2026.12.12.50</sparkle:version>
+            <sparkle:shortVersionString>2026.12.12-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What's new
+
+- Window rules can now ignore windows: either stop FazerWM from managing them entirely, or just keep them out of tiling, focus, and the recent windows switcher.
+- The rule editor also gained a subrole match, so a rule can target windows by their accessibility subrole.
+
+## Fixes
+
+- Changes to a named workspace's presence or label in Settings now take effect immediately instead of only after a relaunch.
+
+]]></description>
+            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.12-beta.2/FazerWM-2026.12.12-beta.2.dmg" length="6803322" type="application/octet-stream" sparkle:edSignature="/F++NiGORMoleh9BcVFzhc3KOP4Cn6NV7GCTBzeDyB9MAhGEpGlz/fF9ZzRCwdFBEkkro57vQ5Sod0Z6CrBsDw=="/>
+        </item>
+        <item>
             <title>2026.12.12-beta</title>
             <pubDate>Sat, 12 Dec 2026 01:48:26 +0000</pubDate>
             <link>https://fazerwm.app</link>
