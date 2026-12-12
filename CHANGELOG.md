@@ -1,3 +1,19 @@
+## FazerWM 2026.12.12-beta.4 — 2026-12-12
+
+## What's new
+
+- Floating window rules can now take their position from a real window: the Window position section lists the floating windows a rule matches, and selecting one fills in X and Y from its current position, as percentages of the display.
+- The X and Y position fields are now directly editable, with a Custom preset. Valid values apply as you type, invalid input gets a red outline while the last valid value stays in place, and fractional percentages like 12.5% are preserved exactly.
+
+## Fixes
+
+- Command-Tab, Command-` and Dock clicks now focus an app whose current window is ignored for focus, falling back to its most recent window that isn't.
+- Clicking a window, or choosing one in Recent Windows or the overview, now focuses the window you picked even when its app reports an ignored window as the focused one.
+- Closing a window that is ignored for focus no longer restores focus to the previous window, unless you had focused that window yourself.
+- Update checks now read the live feed instead of a cached copy, so a just-released version shows up right away rather than up to five minutes late.
+
+---
+
 ## FazerWM 2026.12.12-beta.3 — 2026-12-12
 
 ## What's new
