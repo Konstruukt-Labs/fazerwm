@@ -1,3 +1,15 @@
+## FazerWM 2026.12.14-beta — 2026-12-14
+
+## Fixes
+
+- Cmd+M now minimizes the window that actually holds focus. Pressing it while an unmanaged window such as 1Password was focused used to minimize a managed window instead.
+- Saving your config no longer moves you to a window rule's workspace when the rules are reapplied after the reload.
+- The focus ring on an unmanaged window disappears as soon as that window closes or minimizes, or its app hides with Cmd-H. It used to linger until the next app switch.
+- Typing in a window FazerWM doesn't track no longer pulls focus away when a transient off-screen reading makes the window look closed.
+- Debug keybinds logging no longer records your typing. Only keys bound to a keybind, or presses that were suppressed, reach the log.
+
+---
+
 ## FazerWM 2026.12.12-beta.4 — 2026-12-12
 
 ## What's new
