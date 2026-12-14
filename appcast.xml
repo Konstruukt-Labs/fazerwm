@@ -3,6 +3,26 @@
     <channel>
         <title>FazerWM</title>
         <item>
+            <title>2026.12.14-beta</title>
+            <pubDate>Mon, 14 Dec 2026 00:50:09 +0000</pubDate>
+            <link>https://fazerwm.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2026.12.14.53</sparkle:version>
+            <sparkle:shortVersionString>2026.12.14-beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Fixes
+
+- Cmd+M now minimizes the window that actually holds focus. Pressing it while an unmanaged window such as 1Password was focused used to minimize a managed window instead.
+- Saving your config no longer moves you to a window rule's workspace when the rules are reapplied after the reload.
+- The focus ring on an unmanaged window disappears as soon as that window closes or minimizes, or its app hides with Cmd-H. It used to linger until the next app switch.
+- Typing in a window FazerWM doesn't track no longer pulls focus away when a transient off-screen reading makes the window look closed.
+- Debug keybinds logging no longer records your typing. Only keys bound to a keybind, or presses that were suppressed, reach the log.
+
+]]></description>
+            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.14-beta/FazerWM-2026.12.14-beta.dmg" length="6836218" type="application/octet-stream" sparkle:edSignature="3wvMdFB/jxrIRr7eQ5V9479quoeUr7uErDwRQcZ6CPi1sP5GsmcKFVJQfBuu8T4aQ7AQ9BHrcYw0aECRBo/rDg=="/>
+        </item>
+        <item>
             <title>2026.12.12-beta.4</title>
             <pubDate>Sat, 12 Dec 2026 07:24:14 +0000</pubDate>
             <link>https://fazerwm.app</link>
@@ -42,27 +62,6 @@
 
 ]]></description>
             <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.12-beta.3/FazerWM-2026.12.12-beta.3.dmg" length="6806443" type="application/octet-stream" sparkle:edSignature="700phy0IN5+rYdwNZ/ZpVKAioTtvSLUII49PxGi7MAIdhSvFt2msB4hJb6d9aVajcNK5TVbnVFtpTJbs0llrAA=="/>
-        </item>
-        <item>
-            <title>2026.12.12-beta.2</title>
-            <pubDate>Sat, 12 Dec 2026 04:30:29 +0000</pubDate>
-            <link>https://fazerwm.app</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>2026.12.12.50</sparkle:version>
-            <sparkle:shortVersionString>2026.12.12-beta.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new
-
-- Window rules can now ignore windows: either stop FazerWM from managing them entirely, or just keep them out of tiling, focus, and the recent windows switcher.
-- The rule editor also gained a subrole match, so a rule can target windows by their accessibility subrole.
-
-## Fixes
-
-- Changes to a named workspace's presence or label in Settings now take effect immediately instead of only after a relaunch.
-
-]]></description>
-            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.12-beta.2/FazerWM-2026.12.12-beta.2.dmg" length="6803322" type="application/octet-stream" sparkle:edSignature="/F++NiGORMoleh9BcVFzhc3KOP4Cn6NV7GCTBzeDyB9MAhGEpGlz/fF9ZzRCwdFBEkkro57vQ5Sod0Z6CrBsDw=="/>
         </item>
         <item>
             <title>2026.12.11</title>
