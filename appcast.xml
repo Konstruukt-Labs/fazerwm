@@ -3,6 +3,26 @@
     <channel>
         <title>FazerWM</title>
         <item>
+            <title>2026.12.16-beta</title>
+            <pubDate>Wed, 16 Dec 2026 23:55:43 +0000</pubDate>
+            <link>https://fazerwm.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2026.12.16.55</sparkle:version>
+            <sparkle:shortVersionString>2026.12.16-beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What's new
+
+- Windows belonging to hidden apps are now dimmed and marked with a badge in the overview and the recent windows switcher, so you can tell at a glance which windows are hidden.
+
+## Fixes
+
+- The focus ring no longer stays on screen after a window leaves without closing, such as when a Quick Look panel hides itself.
+
+]]></description>
+            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.16-beta/FazerWM-2026.12.16-beta.dmg" length="6840155" type="application/octet-stream" sparkle:edSignature="ebXSXol0y13ZwyWCIipEsm7RVJtMFiNZ9UJ3dwh0YaqpsbQg2uu9Lmlg3MmyWGZ7VJ5eg96vePu1zsPpMGj4DQ=="/>
+        </item>
+        <item>
             <title>2026.12.16</title>
             <pubDate>Wed, 16 Dec 2026 07:26:49 +0000</pubDate>
             <link>https://fazerwm.app</link>
