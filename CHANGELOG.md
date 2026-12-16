@@ -1,3 +1,30 @@
+## FazerWM 2026.12.16 — 2026-12-16
+
+## What's new
+
+- The setup wizard now covers macOS 27.3's renamed permissions pane, System & App Protection Override, including its new grant steps.
+- Window rules can now ignore windows: either stop FazerWM from managing them entirely, or just keep them out of tiling, focus, and the recent windows switcher.
+- A window ignored for focus takes focus when you click it or ask FazerWM to focus it, including through Recent Windows, the overview, keyboard shortcuts, and gestures. It still won't take focus on its own.
+- Command-Tab, Command-` and Dock clicks now focus an app whose current window is ignored for focus, falling back to its most recent window that isn't.
+- The rule editor also gained a subrole match, so a rule can target windows by their accessibility subrole.
+- Floating window rules can now take their position from a real window: the Window position section lists the floating windows a rule matches, and selecting one fills in X and Y from its current position, as percentages of the display.
+- The X and Y position fields are now directly editable, with a Custom preset. Valid values apply as you type, invalid input gets a red outline while the last valid value stays in place, and fractional percentages like 12.5% are preserved exactly.
+- With focusAfterClose: stayOnWorkspace, closing the last window on a workspace now moves focus to the most recent window on the same display and removes the empty workspace.
+
+## Fixes
+
+- Fixed a bug where a window could get stuck at full height and never shrink again after a display change. Minimum window sizes are now learned more carefully and reset whenever your display setup changes.
+- Cmd+M now minimizes the window that actually holds focus. Pressing it while an unmanaged window such as 1Password was focused used to minimize a managed window instead.
+- Saving your config no longer moves you to a window rule's workspace when the rules are reapplied after the reload.
+- The focus ring on an unmanaged window disappears as soon as that window closes or minimizes, or its app hides with Cmd-H. It used to linger until the next app switch.
+- Typing in a window FazerWM doesn't track no longer pulls focus away when a transient off-screen reading makes the window look closed.
+- Debug keybinds logging no longer records your typing. Only keys bound to a keybind, or presses that were suppressed, reach the log.
+- Update checks now read the live feed instead of a cached copy, so a just-released version shows up right away rather than up to five minutes late.
+- Changes to a named workspace's presence or label in Settings now take effect immediately instead of only after a relaunch.
+- Also includes internal improvements.
+
+---
+
 ## FazerWM 2026.12.14-beta — 2026-12-14
 
 ## Fixes
