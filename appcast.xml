@@ -3,6 +3,40 @@
     <channel>
         <title>FazerWM</title>
         <item>
+            <title>2026.12.16</title>
+            <pubDate>Wed, 16 Dec 2026 07:26:49 +0000</pubDate>
+            <link>https://fazerwm.app</link>
+            <sparkle:version>2026.12.16.54</sparkle:version>
+            <sparkle:shortVersionString>2026.12.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What's new
+
+- The setup wizard now covers macOS 27.3's renamed permissions pane, System & App Protection Override, including its new grant steps.
+- Window rules can now ignore windows: either stop FazerWM from managing them entirely, or just keep them out of tiling, focus, and the recent windows switcher.
+- A window ignored for focus takes focus when you click it or ask FazerWM to focus it, including through Recent Windows, the overview, keyboard shortcuts, and gestures. It still won't take focus on its own.
+- Command-Tab, Command-` and Dock clicks now focus an app whose current window is ignored for focus, falling back to its most recent window that isn't.
+- The rule editor also gained a subrole match, so a rule can target windows by their accessibility subrole.
+- Floating window rules can now take their position from a real window: the Window position section lists the floating windows a rule matches, and selecting one fills in X and Y from its current position, as percentages of the display.
+- The X and Y position fields are now directly editable, with a Custom preset. Valid values apply as you type, invalid input gets a red outline while the last valid value stays in place, and fractional percentages like 12.5% are preserved exactly.
+- With focusAfterClose: stayOnWorkspace, closing the last window on a workspace now moves focus to the most recent window on the same display and removes the empty workspace.
+
+## Fixes
+
+- Fixed a bug where a window could get stuck at full height and never shrink again after a display change. Minimum window sizes are now learned more carefully and reset whenever your display setup changes.
+- Cmd+M now minimizes the window that actually holds focus. Pressing it while an unmanaged window such as 1Password was focused used to minimize a managed window instead.
+- Saving your config no longer moves you to a window rule's workspace when the rules are reapplied after the reload.
+- The focus ring on an unmanaged window disappears as soon as that window closes or minimizes, or its app hides with Cmd-H. It used to linger until the next app switch.
+- Typing in a window FazerWM doesn't track no longer pulls focus away when a transient off-screen reading makes the window look closed.
+- Debug keybinds logging no longer records your typing. Only keys bound to a keybind, or presses that were suppressed, reach the log.
+- Update checks now read the live feed instead of a cached copy, so a just-released version shows up right away rather than up to five minutes late.
+- Changes to a named workspace's presence or label in Settings now take effect immediately instead of only after a relaunch.
+- Also includes internal improvements.
+
+]]></description>
+            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.16/FazerWM-2026.12.16.dmg" length="6836130" type="application/octet-stream" sparkle:edSignature="22ESes5dsoE99EVb+E+cyBROFISKHNulDF6CqXCN8s8AONKAkdKLjXiQjUXYsHfMeI4Rd0TY7v5retyXuElcAA=="/>
+        </item>
+        <item>
             <title>2026.12.14-beta</title>
             <pubDate>Mon, 14 Dec 2026 00:50:09 +0000</pubDate>
             <link>https://fazerwm.app</link>
@@ -21,47 +55,6 @@
 
 ]]></description>
             <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.14-beta/FazerWM-2026.12.14-beta.dmg" length="6836218" type="application/octet-stream" sparkle:edSignature="3wvMdFB/jxrIRr7eQ5V9479quoeUr7uErDwRQcZ6CPi1sP5GsmcKFVJQfBuu8T4aQ7AQ9BHrcYw0aECRBo/rDg=="/>
-        </item>
-        <item>
-            <title>2026.12.12-beta.4</title>
-            <pubDate>Sat, 12 Dec 2026 07:24:14 +0000</pubDate>
-            <link>https://fazerwm.app</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>2026.12.12.52</sparkle:version>
-            <sparkle:shortVersionString>2026.12.12-beta.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new
-
-- Floating window rules can now take their position from a real window: the Window position section lists the floating windows a rule matches, and selecting one fills in X and Y from its current position, as percentages of the display.
-- The X and Y position fields are now directly editable, with a Custom preset. Valid values apply as you type, invalid input gets a red outline while the last valid value stays in place, and fractional percentages like 12.5% are preserved exactly.
-
-## Fixes
-
-- Command-Tab, Command-` and Dock clicks now focus an app whose current window is ignored for focus, falling back to its most recent window that isn't.
-- Clicking a window, or choosing one in Recent Windows or the overview, now focuses the window you picked even when its app reports an ignored window as the focused one.
-- Closing a window that is ignored for focus no longer restores focus to the previous window, unless you had focused that window yourself.
-- Update checks now read the live feed instead of a cached copy, so a just-released version shows up right away rather than up to five minutes late.
-
-]]></description>
-            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.12-beta.4/FazerWM-2026.12.12-beta.4.dmg" length="6831153" type="application/octet-stream" sparkle:edSignature="0vquAALy3xLNlSDvC3gB9DCVTHF6Us11ise50vpzx3UjecQlkMhlQJlxwFoPfE98SveOIgBRG7D8oUY3YIOzBw=="/>
-        </item>
-        <item>
-            <title>2026.12.12-beta.3</title>
-            <pubDate>Sat, 12 Dec 2026 05:12:04 +0000</pubDate>
-            <link>https://fazerwm.app</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>2026.12.12.51</sparkle:version>
-            <sparkle:shortVersionString>2026.12.12-beta.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new
-
-- A window ignored for focus now takes focus when you click it or ask FazerWM to focus it, including through Recent Windows, the overview, keyboard shortcuts, and gestures. It still won't take focus on its own.
-- The ignore options in the window rule editor now use plain-language wording.
-
-]]></description>
-            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.12-beta.3/FazerWM-2026.12.12-beta.3.dmg" length="6806443" type="application/octet-stream" sparkle:edSignature="700phy0IN5+rYdwNZ/ZpVKAioTtvSLUII49PxGi7MAIdhSvFt2msB4hJb6d9aVajcNK5TVbnVFtpTJbs0llrAA=="/>
         </item>
         <item>
             <title>2026.12.11</title>
@@ -132,44 +125,6 @@
 
 ]]></description>
             <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.12.02/FazerWM-2026.12.02.dmg" length="6738773" type="application/octet-stream" sparkle:edSignature="GclDC3OYuX6Rjh0khk2HZvLx6DBzfLPhUc7cymY7GTqQSzqAuE0UhNRpet08XQqJu9FHg3GBjEFPQKN7e5Y1BA=="/>
-        </item>
-        <item>
-            <title>2026.11.26</title>
-            <pubDate>Thu, 26 Nov 2026 20:41:53 +0000</pubDate>
-            <link>https://fazerwm.app</link>
-            <sparkle:version>2026.11.26.40</sparkle:version>
-            <sparkle:shortVersionString>2026.11.26</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new
-
-- FazerWM now has a built-in Hyper key: hold Caps Lock to use it as Hyper, tap it to toggle Caps Lock. A new Settings toggle controls the Caps Lock Hyper mapping and is on by default. Karabiner-Elements is no longer needed for this.
-- First-run setup no longer asks you to configure Karabiner, and if FazerWM's old rule is still in karabiner.json, you're offered a one-time option to disable or remove it.
-- An unresponsive app no longer slows FazerWM down. In testing, the time FazerWM's main thread spent waiting on a frozen app dropped by over 90% (from 64% of its time to 3%), and layout passes that included the frozen window went from about 400 ms to about 12 ms. Hotkeys, layout, and the Overview keep working, and the focus ring follows when you click or switch to the app, as long as its window is on screen.
-- Chromium-based apps, including Chrome and Electron apps like VS Code and Slack, now get accessibility switched on automatically. This fixes most of the flakiness they caused: windows that never appeared in the layout, and resizes and fullscreen changes that silently failed.
-- Display changes are much faster. Unplugging a display moves its windows to the remaining one in about two seconds (it could take up to 31), and after a wake or hot-plug the new layout applies about a second after the last display arrives.
-- Dragging a tab out of a native tab group (Safari, Finder, Terminal) now pulls it out as its own tiled window. With tear-off drop on, the drop zones appear and the tab goes where you release it. It used to snap back into the group.
-- The Overview's new-workspace band (PRO) now appears on every display during a drag, so you can drop a window onto it on any screen.
-- The menu bar menu now has an Overview entry.
-- FazerWM finishes starting up a little sooner. It connects to your apps in parallel and runs the first window scan during launch.
-- Window scans and state updates do much less work, so FazerWM uses less CPU as windows open, close, and move. Layout-only refreshes skip the window scan they never needed.
-- On a new macOS version, the first launch now checks the private macOS APIs FazerWM depends on and logs any that broke.
-
-## Fixes
-
-- Switching workspaces with Cmd+Tab could stall for up to a minute if FazerWM missed a mouse release during a drag. A drag that is already over is now released.
-- Safari tab drags no longer get cancelled partway through.
-- If an app replaces a window mid-drag, the window gets its place in the layout back instead of losing it.
-- Reconnecting a display no longer forces a window back into fullscreen because an old saved layout captured it there.
-- Relaunching FazerWM with a window in native fullscreen no longer stretches that window across the whole screen once you exit fullscreen.
-- A native fullscreen window found at launch is now focused on the Space it's shown on. It used to be left unfocused and parked off the right edge.
-- Closing a window of an app that switches its activation policy (1Password, for one) could crash FazerWM. That's fixed.
-- Small windows in the recent-windows switcher now render at their actual size, instead of a shrunken thumbnail stuck in the corner of an oversized box or stretched to fill the card.
-- Config files that fail to parse now write the error to the debug log. They used to fall back to defaults silently, with nothing in the log to say why.
-- Also includes internal improvements.
-
-]]></description>
-            <enclosure url="https://github.com/Konstruukt-Labs/fazerwm/releases/download/v2026.11.26/FazerWM-2026.11.26.dmg" length="6521568" type="application/octet-stream" sparkle:edSignature="Q+4afuDpN4w1P9tWrZmXHvw2jFRotzOGo5Vp4/SRhHmCOjqSbikMefE4vXSePCZdd8tTLYuOtOmJ4Aj/ZlyfDA=="/>
         </item>
     </channel>
 </rss>
