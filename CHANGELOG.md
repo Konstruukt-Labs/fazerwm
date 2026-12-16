@@ -1,3 +1,15 @@
+## FazerWM 2026.12.16-beta — 2026-12-16
+
+## What's new
+
+- Windows belonging to hidden apps are now dimmed and marked with a badge in the overview and the recent windows switcher, so you can tell at a glance which windows are hidden.
+
+## Fixes
+
+- The focus ring no longer stays on screen after a window leaves without closing, such as when a Quick Look panel hides itself.
+
+---
+
 ## FazerWM 2026.12.16 — 2026-12-16
 
 ## What's new
