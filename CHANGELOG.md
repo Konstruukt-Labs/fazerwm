@@ -1,3 +1,18 @@
+## FazerWM 2026.12.23 — 2026-12-23
+
+## What's new
+
+- About now credits the developer, and a new Licenses menu entry opens the bundled license text.
+- Windows from hidden apps appear dimmed with a badge in the overview and recent windows switcher.
+
+## Fixes
+
+- Closing an app now removes its windows from columns instead of leaving them behind.
+- The focus ring disappears when a window such as Quick Look leaves the screen without closing.
+- Also includes internal improvements.
+
+---
+
 ## FazerWM 2026.12.16-beta — 2026-12-16
 
 ## What's new
