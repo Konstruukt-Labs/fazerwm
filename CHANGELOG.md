@@ -1,3 +1,18 @@
+## FazerWM 2026.12.30 — 2026-12-30
+
+## What's new
+
+- Settings can be searched. Typing in the sidebar filters entries, and choosing a result opens its tab, scrolls to the row, and highlights it.
+
+## Fixes
+
+- Window layouts recover correctly after a display wakes from sleep. Placements are held while recovery is pending, and a display that briefly drops out and returns no longer commits a partial arrangement.
+- A display that reconnects with a new identifier after sleep no longer reads as a smaller set than the one you saved, so your layout is not replaced by a stale arrangement.
+
+- Also includes internal improvements.
+
+---
+
 ## FazerWM 2026.12.23 — 2026-12-23
 
 ## What's new
